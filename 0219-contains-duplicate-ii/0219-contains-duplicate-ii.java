@@ -19,13 +19,14 @@ class Solution {
 
             if (map.containsKey(nums[i])) {
 
-                int previousIndex = map.get(nums[i]);
+                int previousIndex = map.get(nums[i]);   //getting index of the key in variable previous index
 
                 if (i - previousIndex <= k) {
                     return true;
                 }
             }
 
+              // here nums[i] is the key and i is the vale which is  index we are storing in map  
             map.put(nums[i], i);
         }
 
