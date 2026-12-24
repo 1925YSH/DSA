@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/1925YSH/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2256-minimum-average-difference](https://github.com/1925YSH/DSA/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/1925YSH/DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/1925YSH/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2498-frog-jump-ii](https://github.com/1925YSH/DSA/tree/master/2498-frog-jump-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/1925YSH/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/1925YSH/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/1925YSH/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/1925YSH/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2262-total-appeal-of-a-string](https://github.com/1925YSH/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/1925YSH/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/1925YSH/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/1925YSH/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/1925YSH/DSA/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/1925YSH/DSA/tree/master/0412-fizz-buzz) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/1925YSH/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/1925YSH/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/1925YSH/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3360-stone-removal-game](https://github.com/1925YSH/DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/1925YSH/DSA/tree/master/3498-reverse-degree-of-a-string) |
